@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MangaNur — Каталог</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Каталог манги</h1>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">Все</button>
+      <button class="filter-btn" data-filter="shonen">Шонен</button>
+      <button class="filter-btn" data-filter="action">Экшен</button>
+      <button class="filter-btn" data-filter="fantasy">Фэнтези</button>
+      <button class="filter-btn" data-filter="dark">Тёмное</button>
+    </div>
+    <div class="header-row">
+      <input type="search" id="search" placeholder="Поиск манги...">
+    </div>
+  </header>
+
+  <main class="manga-container">
+    <!-- Манга карточки -->
+    <a class="manga-card" data-cat="dark shonen action" href="details1.html#death-note">
+      <img src="https://avatars.mds.yandex.net/i?id=242ec514039f97818de6ce4ecd78c234_l-5255476-images-thumbs&n=13" alt="Death Note">
+      <h3>Death Note</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen action adventure" href="details1.html#naruto">
+      <img src="https://avatars.mds.yandex.net/i?id=6b3c2fbf3e57bef3e41a85de3a259840_l-5869219-images-thumbs&n=13" alt="Naruto">
+      <h3>Naruto</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen adventure fantasy" href="details1.html#one-piece">
+      <img src="https://cdn.myanimelist.net/images/manga/2/253146.jpg" alt="One Piece">
+      <h3>One Piece</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen action fantasy" href="details1.html#bleach">
+      <img src="https://avatars.mds.yandex.net/i?id=fc2ed87d44e174f95e1e57cd69b39ff940e7e7ff-5287068-images-thumbs&n=13" alt="Bleach">
+      <h3>Bleach</h3>
+    </a>
+
+    <a class="manga-card" data-cat="dark action shonen" href="details1.html#attack-on-titan">
+      <img src="https://avatars.mds.yandex.net/i?id=a10947de7f6c3268ed74101ff18bf454e8b35cd1-4081079-images-thumbs&n=13" alt="Attack on Titan">
+      <h3>Attack on Titan</h3>
+    </a>
+
+    <a class="manga-card" data-cat="action dark fantasy" href="details1.html#demon-slayer">
+      <img src="https://img3.mixlib.me//manga/kimetsu-no-yaiba/chapters/1-1/001_tOP9.png" alt="Demon Slayer">
+      <h3>Demon Slayer</h3>
+    </a>
+
+    <a class="manga-card" data-cat="action dark shonen" href="details1.html#jujutsu-kaisen">
+      <img src="https://xlm.ru/storage/uploads/images/2022/04/12/HbWFqn8nqvgDi5Pn2trQoDRBeXZa7VuXH7dKYCt7-480x_.jpeg" alt="Jujutsu Kaisen">
+      <h3>Jujutsu Kaisen</h3>
+    </a>
+
+    <a class="manga-card" data-cat="dark horror action" href="details1.html#tokyo-ghoul">
+      <img src="https://i.ebayimg.com/images/g/9JsAAOSwzzxjNSw3/s-l1600.jpg" alt="Tokyo Ghoul">
+      <h3>Tokyo Ghoul</h3>
+    </a>
+
+    <a class="manga-card" data-cat="fantasy adventure shonen" href="details1.html#fairy-tail">
+      <img src="https://avatars.mds.yandex.net/i?id=7bb28bcb1f0ea32e76455ccb2efc0da179479b54-12528090-images-thumbs&n=13" alt="Fairy Tail">
+      <h3>Fairy Tail</h3>
+    </a>
+
+    <a class="manga-card" data-cat="fantasy action shonen" href="details1.html#black-clover">
+      <img src="https://avatars.mds.yandex.net/i?id=dde06953781f4ef00418a17514ec464ede8a5a90-9053276-images-thumbs&n=13" alt="Black Clover">
+      <h3>Black Clover</h3>
+    </a>
+
+    <a class="manga-card" data-cat="dark action" href="details1.html#chainsaw-man">
+      <img src="https://avatars.mds.yandex.net/i?id=4a478836505ef9cdf4b6ef1284bd216cf042e9d1-8448606-images-thumbs&n=13" alt="Chainsaw Man">
+      <h3>Chainsaw Man</h3>
+    </a>
+
+    <a class="manga-card" data-cat="action historical" href="details1.html#vinland-saga">
+      <img src="https://avatars.mds.yandex.net/i?id=3b598995b45ba185b957cdbc5acf83b26977afc5-4824087-images-thumbs&n=13" alt="Vinland Saga">
+      <h3>Vinland Saga</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen adventure" href="details1.html#hunter-x-hunter">
+      <img src="https://avatars.mds.yandex.net/i?id=efa6c1ab986b229c7713fb952243c3f7fe5eb6ea-5888296-images-thumbs&n=13" alt="Hunter x Hunter">
+      <h3>Hunter x Hunter</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen action" href="details1.html#my-hero-academia">
+      <img src="https://avatars.mds.yandex.net/i?id=8c6bf77c52a039d293612f08e00c6a923a8d1c40-8177627-images-thumbs&n=13" alt="My Hero Academia">
+      <h3>My Hero Academia</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen fantasy adventure" href="details1.html#fullmetal-alchemist">
+      <img src="https://avatars.mds.yandex.net/i?id=abd5752b0651b45e6da0ce23c5ea9884e26c33d3-12615441-images-thumbs&n=13" alt="Fullmetal Alchemist">
+      <h3>Fullmetal Alchemist</h3>
+    </a>
+
+    <a class="manga-card" data-cat="dark seinen horror" href="details2.html#berserk">
+      <img src="https://avatars.mds.yandex.net/i?id=dc47e1bded2b48c948cd2f8aa97862cb57d21b07-5583685-images-thumbs&n=13" alt="Berserk">
+      <h3>Berserk</h3>
+    </a>
+<a class="manga-card" data-cat="seinen action" href="details2.html#vagabond">
+      <img src="https://avatars.mds.yandex.net/i?id=fe4f79a520ec0b09bb3410609f25281483d05135-5428196-images-thumbs&n=13" alt="Vagabond">
+      <h3>Vagabond</h3>
+    </a>
+
+    <a class="manga-card" data-cat="seinen thriller" href="details2.html#monster">
+      <img src="https://avatars.mds.yandex.net/i?id=388d1d0b9ccbe6517ec3eb36d7eab83ab1234a24-6355690-images-thumbs&n=13" alt="Monster">
+      <h3>Monster</h3>
+    </a>
+
+    <a class="manga-card" data-cat="dark action fantasy" href="details2.html#dorohedoro">
+      <img src="https://avatars.mds.yandex.net/i?id=bac752ed5312388a74eac5ed344d56fce69eda96-4120675-images-thumbs&n=13" alt="Dorohedoro">
+      <h3>Dorohedoro</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen science action" href="details2.html#dr-stone">
+      <img src="https://avatars.mds.yandex.net/i?id=effa5eb1b11ff9e72399442a7f60527d4b776d85-4772764-images-thumbs&n=13" alt="Dr. Stone">
+      <h3>Dr. Stone</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen thriller dark" href="details2.html#promised-neverland">
+      <img src="https://avatars.mds.yandex.net/i?id=759c398eee56847ab3109770bd636ffb29b974a8-5525759-images-thumbs&n=13" alt="The Promised Neverland">
+      <h3>The Promised Neverland</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen action supernatural" href="details2.html#mob-psycho-100">
+      <img src="https://avatars.mds.yandex.net/i?id=0c129b12ac29b0b9dacf7ac7abe0aa900b7c3467-8266553-images-thumbs&n=13" alt="Mob Psycho 100">
+      <h3>Mob Psycho 100</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen sports" href="details2.html#haikyuu">
+      <img src="https://avatars.mds.yandex.net/i?id=cfb6cb12c2474e52fa70a9e2d09a3c20659bddb4-5432883-images-thumbs&n=13" alt="Haikyuu!!">
+      <h3>Haikyuu!!</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen sports" href="details2.html#blue-lock">
+      <img src="https://avatars.mds.yandex.net/i?id=14ce3c1ebeb2e4ff6445f23a2c6f3e2c4a487be0-4513470-images-thumbs&n=13" alt="Blue Lock">
+      <h3>Blue Lock</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen dark fantasy" href="details2.html#black-butler">
+      <img src="https://avatars.mds.yandex.net/i?id=c4e4b21decad958ce077c1371a50b6abd8468b39-4470294-images-thumbs&n=13" alt="Black Butler">
+      <h3>Black Butler</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen dark fantasy" href="details2.html#platinum-end">
+      <img src="https://avatars.mds.yandex.net/i?id=cfaa04ebeb92399126967e5e5a3c3edbeed9a6d9-5351557-images-thumbs&n=13" alt="Platinum End">
+      <h3>Platinum End</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen drama romance" href="details2.html#nana">
+      <img src="https://avatars.mds.yandex.net/i?id=4937cec8f690338cfa9014a34379a890fe897e71-12938156-images-thumbs&n=13" alt="NANA">
+      <h3>NANA</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen drama psychological" href="details2.html#punpun">
+      <img src="https://avatars.mds.yandex.net/i?id=16c2b0c98eef8fadbc5f84fa2836de9d-4078141-images-thumbs&n=13" alt="Oyasumi Punpun">
+      <h3>Oyasumi Punpun</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen romance comedy" href="details2.html#kaguya">
+      <img src="https://avatars.mds.yandex.net/i?id=615fdb841eb1842351f33fc83e9f2a79333a3ad9-4080498-images-thumbs&n=13" alt="Kaguya-sama: Love is War">
+      <h3>Kaguya-sama: Love is War</h3>
+    </a>
+
+    <a class="manga-card" data-cat="shonen action comedy" href="details2.html#spy-x-family">
+      <img src="https://avatars.mds.yandex.net/i?id=f8ef322e3b26789aed9c393bb2bca1d5b8f95f4b-12384317-images-thumbs&n=13" alt="Spy x Family">
+      <h3>Spy x Family</h3>
+    </a>
+  </main>
+
+  <script src="style.js"></script>
+  <footer class="site-footer">
+  <a href="login.html" class="link">©MangaNur </a>
+  </footer>
+
+</body>
+</html>

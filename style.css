@@ -1,0 +1,282 @@
+/* === Общий стиль === */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #0d0d0d;
+  color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  color: #fff;
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
+  color: #ff4d6d;
+}
+
+a:hover {
+  color: #ff7fa3;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+/* === Центровка карточки входа === */
+.center-card {
+  max-width: 400px;
+  margin: 60px auto;
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255, 77, 109, 0.2);
+  text-align: center;
+}
+
+.center-card h1 {
+  margin-bottom: 10px;
+  font-size: 2em;
+  color: #ff4d6d;
+}
+
+.center-card .lead {
+  color: #ccc;
+  margin-bottom: 20px;
+  font-size: 0.9em;
+}
+
+.form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  background: #2b2b2b;
+  color: #fff;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff4d6d;
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  margin: 10px 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff6785;
+}
+
+.btn.alt {
+  background: #333;
+}
+
+.note {
+  font-size: 0.8em;
+  color: #999;
+  margin-top: 15px;
+}
+
+/* === Каталог манги === */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #222;
+  color: #fff;
+  padding: 5px 2px;
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+input[type="search"] {
+  background: #1f1f1f;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  color: #fff;
+  width: 220px;
+}
+
+.filter-bar {
+  text-align: center;
+  display: inline;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+.filter-btn {
+  background: #2a2a2a;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: #ff4d6d; /* Используем твой основной цвет */
+}
+
+.manga-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+  padding-top: 110px; /* под header */
+  margin-top: 100px; /* чтобы не перекрывал header */
+}
+
+.manga-card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(255, 77, 109, 0.15);
+}
+
+.manga-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(255, 77, 109, 0.25);
+}
+
+.manga-card h3 {
+  padding: 10px;
+  color: #fff;
+  font-size: 1em;
+}
+
+/* === Детали манги === */
+.details-list {
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+  margin-top: 140px; /* под header */
+}
+
+.detail-item {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 40px;
+  box-shadow: 0 0 10px rgba(255, 77, 109, 0.2);
+}
+
+.video-wrap {
+  margin-top: 15px;
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+}
+
+.video-wrap iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 10px;
+}
+
+/* === Футер === */
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  font-size: 0.9em;
+  border-top: 1px solid #333;
+  background: #111;
+}
+
+/* === Соц. сети и чипсы === */
+.social-icons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: #f3f4f6;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+
+.social-icons a:hover {
+  background: #e5e7eb;
+}
+
+.social-icons i {
+  font-size: 18px;
+}
+
+.chip {
+  display:block;
+  padding: 8px 12px;
+  color: white;
+  font-size: 0.85em;
+}
+.next-catalog {
+  text-align: right;
+  margin: 0px 10px;
+}
+.header-row {
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* === Анимация появления карточек при загрузке === */
+.manga-card {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.5s ease;
+}
+
+.manga-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.manga-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 0 20px rgba(255, 77, 109, 0.4);
+}
+.next-catalog .btn {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.next-catalog .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(255, 77, 109, 0.5);
+}
